@@ -1,0 +1,14 @@
+
+<web-app>
+
+    <servlet>
+        <servlet-name>CarServlet</servlet-name>
+        <servlet-class>CarServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CarServlet</servlet-name>
+        <url-pattern>/CarServlet</url-pattern>
+    </servlet-mapping>
+
+</web-app>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Price Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        form {
+            display: inline-block;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Car Price After Tax Calculation</h2>
+
+<form action="CarServlet" method="post">
+
+    Car Name:
+    <input type="text" name="carname"><br><br>
+
+    Car Price:
+    <input type="text" name="price"><br><br>
+
+    Tax Percentage:
+    <input type="text" name="tax"><br><br>
+
+    <input type="submit" value="Calculate">
+
+</form>
+
+<footer>
+    @24071A05K4
+</footer>
+
+</body>
+</html>
